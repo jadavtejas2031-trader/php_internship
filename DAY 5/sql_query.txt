@@ -1,0 +1,60 @@
+select * from categories;
+select * from notices;
+select * from users;
+
+select name from user where user_id=1;
+select title from notices where notice_id=3;
+select category_name from categories where category_id=3;
+
+insert into notices
+(user_id, category_id, title, description, publish_date, expiry_date, status)
+values
+(1, 1, 'BCA Semester 6 Exam',
+ 'BCA Semester 6 examination starts from 15 January.',
+ '2026-12-31', '2027-01-15', 'Active'),
+
+(2, 2, 'Annual Function',
+ 'Annual function will be organised in college.',
+ '2026-12-31', '2027-01-10', 'Active');
+
+insert into categories (category_name, description)
+values
+('Examination', 'All examination related notices'),
+('Events', 'College events and functions'),
+('Holidays', 'College holiday announcements'),
+('Sports', 'Sports activities and tournaments'),
+('General', 'General college announcements');
+
+insert into user (user_id,name,email,password,role) values (1,'Tejas','tejas@gmail.com','tejas@7727','Admin'),
+(2,'Bhautik','bhautik@gmail.com','bhautik@1303','Faculty');
+
+
+update categories set category_name = 'Events' where category_id = 1;
+
+update notices set notice_title = 'Updated Exam Schedule' where notice_id = 1;
+
+update users set role = 'faculty' where user_id = 1;
+
+
+delete from notices wher notice_id=1;
+
+delete from categories where category_id=1;
+
+delete from users where user_id=1;
+
+
+select notices.*, categories.category_name, users.name
+from notices
+inner join categories ON notices.category_id=categories.category_id
+inner join users ON notices.user_id=users.user_id;
+
+select
+    notices.notice_id,
+    notices.notice_title,
+    notices.notice_description,
+    categories.category_name
+from notices
+inner join categories
+on notices.category_id = categories.category_id;
+
+
