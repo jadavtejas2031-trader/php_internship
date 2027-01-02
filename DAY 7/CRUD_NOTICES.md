@@ -1,7 +1,7 @@
 # College Notice Board Management System
 For watching output click below link
 -------------------------------------
-https://drive.google.com/file/d/1kaE9PR6jT7Qt2KssmbDhuMYBqOQ3WpUf/view?usp=drivesdk
+[https://drive.google.com/file/d/1kaE9PR6jT7Qt2KssmbDhuMYBqOQ3WpUf/view?usp=drivesdk](https://drive.google.com/file/d/1kaE9PR6jT7Qt2KssmbDhuMYBqOQ3WpUf/view?usp=drivesdk)
 
 ## Project Description
 The College Notice Board Management System is a PHP and MySQL-based web application that allows colleges to manage and publish notices efficiently.
